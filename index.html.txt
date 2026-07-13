@@ -9,8 +9,12 @@
   <script src="new.js"></script
 
 
+
 --------->
 <title>Document</title>
   </head>
   <body></body>
   <script src="new.js"></script
+
+third code
+
